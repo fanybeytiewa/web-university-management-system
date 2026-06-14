@@ -1,0 +1,208 @@
+body {
+  font-family:
+    "Avenir Next", "Avenir", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: linear-gradient(135deg, #fff5f8 0%, #fdf0f4 100%);
+  color: #2d3748;
+  margin: 0;
+  padding: 40px 20px;
+  min-height: 100vh;
+  box-sizing: border-box;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+/* HEADER & TITLES */
+h1,
+h2,
+h3 {
+  color: #ff3370;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 20px;
+  letter-spacing: -0.5px;
+}
+
+h2 {
+  font-size: 2rem;
+  border-bottom: 2px solid #ffd1e1;
+  padding-bottom: 8px;
+  display: inline-block;
+}
+
+/* LINKS */
+a {
+  color: #ff3370;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+a:hover {
+  color: #d60040;
+}
+
+/* CONTAINER (automatically centered via body, but keep style for structure) */
+.container {
+  width: 100%;
+}
+
+/* TABLES WITH CARD DESIGN & ROUNDED CORNERS */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #ffffff;
+  margin-top: 20px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(255, 77, 136, 0.08);
+  border: 1px solid rgba(255, 77, 136, 0.1);
+}
+
+th {
+  background: linear-gradient(90deg, #ff4d88 0%, #ff3370 100%);
+  color: #ffffff;
+  padding: 14px 18px;
+  font-weight: 600;
+  text-align: left;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+td {
+  padding: 14px 18px;
+  border-bottom: 1px solid #f7f9fa;
+  color: #4a5568;
+  font-size: 0.95rem;
+  transition: background-color 0.2s ease;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+tr:hover td {
+  background-color: #fff9fb;
+}
+
+/* BUTTONS & SUBMITS */
+button,
+input[type="submit"] {
+  background: linear-gradient(135deg, #ff4d88 0%, #ff3370 100%);
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-family: "Outfit", sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(255, 51, 112, 0.2);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+button:hover,
+input[type="submit"]:hover {
+  background: linear-gradient(135deg, #e6005c 0%, #d60040 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(255, 51, 112, 0.3);
+}
+
+button:active,
+input[type="submit"]:active {
+  transform: translateY(1px);
+}
+
+/* FORMS */
+form {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(255, 77, 136, 0.06);
+  border: 1px solid rgba(255, 77, 136, 0.08);
+  max-width: 500px;
+  margin-top: 15px;
+}
+
+input:not([type="checkbox"]),
+select {
+  padding: 10px 14px;
+  margin-top: 6px;
+  margin-bottom: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 8px;
+  font-family: "Outfit", sans-serif;
+  font-size: 0.95rem;
+  color: #2d3748;
+  background-color: #f8fafc;
+  transition: all 0.2s ease;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #ff4d88;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(255, 77, 136, 0.15);
+}
+
+/* HORIZONTAL LINES */
+hr {
+  margin: 30px 0;
+  border: none;
+  border-top: 2px dashed #ffd1e1;
+}
+
+/* BUTTON-LIKE LINKS (E.G. NAVIGATION) */
+a.button,
+a[href*="add.php"],
+a[href*="-index.php"],
+a[href*="teach-index.php"],
+a[href*="spec-index.php"],
+a[href*="dep-index.php"],
+a[href*="../index1.php"] {
+  display: inline-block;
+  padding: 10px 18px;
+  background-color: #ffe6f0;
+  color: #ff3370;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-right: 8px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 5px rgba(255, 77, 136, 0.05);
+  transition: all 0.2s ease;
+}
+
+a.button:hover,
+a[href*="add.php"]:hover,
+a[href*="-index.php"]:hover,
+a[href*="teach-index.php"]:hover,
+a[href*="spec-index.php"]:hover,
+a[href*="dep-index.php"]:hover,
+a[href*="../index1.php"]:hover {
+  background-color: #ff3370;
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(255, 51, 112, 0.15);
+  text-decoration: none;
+}
+
+.teacher-row {
+  display: flex; /* Подрежда елементите в линия */
+  align-items: center; /* Центрира чекбокса и текста вертикално */
+  gap: 10px; /* Прави разстояние между чекбокса и името */
+  margin-bottom: 8px; /* Добавя малко разстояние между отделните преподаватели */
+}
+
+.teacher-row input[type="checkbox"] {
+  margin: 0;
+  flex-shrink: 0;
+  width: auto; /* За застраховка, че чекбоксът няма да се разпъне */
+  cursor: pointer;
+}
